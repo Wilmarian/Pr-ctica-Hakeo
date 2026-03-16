@@ -1,0 +1,6 @@
+Hackear wifi
+
+iwconfig 
+sudo airmon-ng check kill
+airmon-ng  start 
+fern-wifi-cracker
